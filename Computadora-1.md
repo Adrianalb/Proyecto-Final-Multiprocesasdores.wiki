@@ -6,6 +6,6 @@
 
 ### **Tiempos de ejecución:**
 
-### **Numero optimo de threads:**
+### **Numero óptimo de threads:**
 
 ### **Ejecuciones:**
