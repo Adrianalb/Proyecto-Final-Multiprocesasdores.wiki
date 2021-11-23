@@ -1,5 +1,6 @@
 ## Características de la Computadora
 * Sistema Operativo: Windows 10
+* Procesador: Intel Core i7-7700HQ 2.8GHz
 * RAM: 16GB
 * ROM: 1TB
 * Tarjeta grafica: NVIDIA GEFORCE GTX 1050 4GB
