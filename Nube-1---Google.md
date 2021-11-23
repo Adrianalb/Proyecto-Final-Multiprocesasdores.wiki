@@ -1,8 +1,8 @@
 ### **Características de la computadora:**
-* Sistema operativo: Windows 10 Home 64 bits
-* RAM: 8 GB
-* Procesador: intel core i7-5500U 2.4 GHz 
-* Tarjeta gráfica: GeForce 920M 4 GB
+* Sistema operativo: ubuntu-1804-bionic-v20211103
+* RAM: 2 GB
+* Procesador: intel celeron n2910 1.6 GHz 
+* Tarjeta gráfica: ninguno
 
 ### **Tiempos de ejecución:**
 
