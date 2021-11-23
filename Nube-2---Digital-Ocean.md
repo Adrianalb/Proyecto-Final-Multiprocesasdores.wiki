@@ -23,7 +23,7 @@ Se calculó el área debajo de la curva usando 10^8 puntos.
 
 Ejecución:
 
-![](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20computadora%202/ejecucion_pi.JPG)
+![](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20digital%20ocean/ejecucion_pi.JPG)
 
 ### Conversión de una imagen a escala de grises
 Imagen original:
@@ -32,7 +32,7 @@ Imagen original:
 
 Ejecución: 
 
-![](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20computadora%202/ejecucion_grises.JPG)
+![](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20digital%20ocean/ejecucion_gris.JPG)
 
 Resultado:
 
@@ -45,7 +45,7 @@ Imagen original:
 
 Ejecución: 
 
-![](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20computadora%202/ejecucion_blurring.JPG)
+![](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20digital%20ocean/ejecucion_blurring.JPG)
 
 Resultado:
 
