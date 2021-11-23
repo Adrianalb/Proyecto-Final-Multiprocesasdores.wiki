@@ -5,3 +5,7 @@
 * Tarjeta gráfica: GeForce 920M 4 GB
 
 ### **Tiempos de ejecución:**
+
+### **Numero optimo de threads:**
+
+### **Ejecuciones:**
