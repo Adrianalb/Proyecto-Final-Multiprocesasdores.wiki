@@ -36,7 +36,7 @@ Ejecución:
 
 Resultado:
 
-[Click aquí para ver la imagen procesada](https://drive.google.com/file/d/17A82oMNKE5WEbr1Jcc3Q82hXQJnr4ayr/view?usp=sharing)
+[Click aquí para ver la imagen procesada](https://drive.google.com/file/d/17SbDb_vnYtIYfeoBysBJj8YxZZYqEzeM/view?usp=sharing)
 
 ### Efecto Blurring
 Imagen original:
@@ -49,4 +49,4 @@ Ejecución:
 
 Resultado:
 
-[Click aquí para ver la imagen procesada](https://drive.google.com/file/d/1Ro-cV0sPiKkWI6ErTkGjhYGXmq8dk2uU/view?usp=sharing)
+[Click aquí para ver la imagen procesada](https://drive.google.com/file/d/1duikgUceMPXCSURT4XDPLbIPbBKL1Y66/view?usp=sharing)
