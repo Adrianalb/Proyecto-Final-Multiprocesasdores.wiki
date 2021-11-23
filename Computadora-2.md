@@ -12,7 +12,7 @@ Al ejecutar el programa para obtener los tiempos de ejecución dependiendo del n
 ## Número óptimo de threads
 Al graficar los tiempos con respecto al numero de threads utilizados se obtuvo la siguiente gráfica:
 
-![](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20computadora%202/grafica.JPG)
+[Click aquí para ver la imagen procesada](https://drive.google.com/drive/u/1/folders/1Z34axN52LEwaVZYyOARwAoWyz9ZMbRjR)
 
 **Obteniendo que el número óptimo de threads es 8**
 ## Ejecuciones
