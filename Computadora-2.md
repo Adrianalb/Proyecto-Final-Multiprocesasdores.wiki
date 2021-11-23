@@ -18,4 +18,5 @@ Al graficar los tiempos con respecto al numero de threads utilizados se obtuvo l
 ## Ejecuciones
 ### Cálculo del área bajo la curva 
 ### Conversión de una imagen a escala de grises
+![](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Imagenes%20originales/sample2.bmp)
 ### Efecto Blurring
