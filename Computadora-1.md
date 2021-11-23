@@ -1,1 +1,1 @@
-Juan Carlos
+### **Características de la computadora:**
