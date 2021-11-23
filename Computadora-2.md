@@ -4,14 +4,18 @@
 * ROM: 1TB
 * Tarjeta grafica: NVIDIA GEFORCE GTX 1050 4GB
 
-### Tiempo de ejecución
+## Tiempo de ejecución
 Al ejecutar el programa para obtener los tiempos de ejecución dependiendo del número de threads utilizados se obtuvieron los siguientes resultados:
 
 ![](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20computadora%202/Tiempo_computadora_2.JPG)
 
-### Número óptimo de threads
+## Número óptimo de threads
 Al graficar los tiempos con respecto al numero de threads utilizados se obtuvo la siguiente gráfica:
 
 ![](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20computadora%202/grafica.JPG)
 
 **Obteniendo que el número óptimo de threads es 8**
+## Ejecuciones
+### Cálculo del área bajo la curva 
+### Conversión de una imagen a escala de grises
+### Efecto Blurring
