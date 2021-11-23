@@ -6,7 +6,7 @@
 
 ### **Tiempos de ejecución:**
 
-![](https://drive.google.com/file/d/1OVI5gLehBdE20eZKMCU3Wj-A-bl8eWvy/view?usp=sharing)
+
 
 
 
