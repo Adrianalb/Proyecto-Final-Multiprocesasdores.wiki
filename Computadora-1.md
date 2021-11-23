@@ -5,6 +5,8 @@
 * Tarjeta gráfica: GeForce 920M 4 GB
 
 ### **Tiempos de ejecución:**
+Al ejecutar el programa para obtener los tiempos de ejecución dependiendo del número de threads utilizados se obtuvieron los siguientes resultados:
+
 
 ### **Numero óptimo de threads:**
 
