@@ -15,6 +15,10 @@ Al graficar los tiempos con respecto al numero de threads utilizados se obtuvo l
 **Obteniendo que el número óptimo de threads es 8**
 ## Ejecuciones
 ### Cálculo del área bajo la curva 
+Se calculó el área debajo de la curva usando 10^8 puntos
+Ejecución:
+https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20computadora%202/ejecucion_pi.JPG
+
 ### Conversión de una imagen a escala de grises
 Imagen original:
 
@@ -29,3 +33,14 @@ Resultado:
 [Click aquí para ver la imagen procesada](https://drive.google.com/file/d/17A82oMNKE5WEbr1Jcc3Q82hXQJnr4ayr/view?usp=sharing)
 
 ### Efecto Blurring
+Imagen original:
+
+![](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Imagenes%20originales/sample2.bmp)
+
+Ejecución: 
+
+![](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20computadora%202/ejecucion_blurring.JPG)
+
+Resultado:
+
+[Click aquí para ver la imagen procesada](https://drive.google.com/file/d/1Ro-cV0sPiKkWI6ErTkGjhYGXmq8dk2uU/view?usp=sharing)
