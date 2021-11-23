@@ -12,12 +12,11 @@ Al ejecutar el programa para obtener los tiempos de ejecución dependiendo del n
 ## Número óptimo de threads
 Al graficar los tiempos con respecto al numero de threads utilizados se obtuvo la siguiente gráfica:
 
-[Click aquí para ver la imagen procesada](https://drive.google.com/drive/u/1/folders/1Z34axN52LEwaVZYyOARwAoWyz9ZMbRjR)
-
 **Obteniendo que el número óptimo de threads es 8**
 ## Ejecuciones
 ### Cálculo del área bajo la curva 
 ### Conversión de una imagen a escala de grises
 ![](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Imagenes%20originales/sample2.bmp)
-![](https://drive.google.com/drive/u/1/folders/1Z34axN52LEwaVZYyOARwAoWyz9ZMbRjR)
+[Click aquí para ver la imagen procesada](https://drive.google.com/file/d/17A82oMNKE5WEbr1Jcc3Q82hXQJnr4ayr/view?usp=sharing)
+![]([Click aquí para ver la imagen procesada](https://drive.google.com/file/d/17A82oMNKE5WEbr1Jcc3Q82hXQJnr4ayr/view?usp=sharing))
 ### Efecto Blurring
