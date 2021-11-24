@@ -6,8 +6,18 @@
 
 ### **Tiempos de ejecución:**
 Al ejecutar el programa para obtener los tiempos de ejecución dependiendo del número de threads utilizados se obtuvieron los siguientes resultados:
-
+[test](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20computadora%201/pruebaNtCompu1.jpeg)
+![test](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20computadora%201/pruebaNtCompu1.jpeg)
 
 ### **Numero óptimo de threads:**
 
+
 ### **Ejecuciones:**
+
+Resultado la obtencion del valor PI.
+![testPi](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20computadora%201/pruebaPiCompu1.jpeg)
+
+
+
+Resultado del cambio a escala de grises.
+![test](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20computadora%201/pruebaGrayCompu1.jpeg)
