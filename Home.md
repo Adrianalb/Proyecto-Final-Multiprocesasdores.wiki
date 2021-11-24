@@ -5,6 +5,6 @@ Se probarón 3 diferentes algoritmos en 3 computadoras virtuales.
      Los 3 provedores de servicio que utilizamos fueron:
      * Google
      * Digital Ocean
-     * IBM
+     * Linode
 
 Y así mismo se encontró el número  ́optimo de threads para cada computadora.
