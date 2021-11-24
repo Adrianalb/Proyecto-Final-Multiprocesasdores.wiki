@@ -17,7 +17,8 @@ Al ejecutar el programa para obtener los tiempos de ejecución dependiendo del n
 Resultado la obtencion del valor PI.
 ![testPi](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20computadora%201/pruebaPiCompu1.jpeg)
 
-
-
 Resultado del cambio a escala de grises.
 ![test](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20computadora%201/pruebaGrayCompu1.jpeg)
+
+Resultado del Blur.
+![blur](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20computadora%201/pruebaBlurCompu1.jfif)
