@@ -3,7 +3,7 @@
 * Procesador: 1 Intel vCPU 
 * RAM:  2 GB 
 * ROM: 50 GB
-* Ubicación: Nueva York
+* Ubicación: Atlanta, GA
 
 ## Tiempo de ejecución
 Al ejecutar el programa para obtener los tiempos de ejecución dependiendo del número de threads utilizados se obtuvieron los siguientes resultados:
