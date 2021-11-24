@@ -33,7 +33,7 @@ Ejecución:
 
 Resultado:
 
-[Click aquí para ver la imagen procesada](https://drive.google.com/file/d/1V1eZ0e14U9jLLpZhmI-TPm7N1NP-PfWS/view?usp=sharing)
+[Click aquí para ver la imagen procesada](https://drive.google.com/file/d/1j-THSMEAPIqh9cr-Dw_umGzPfe4B9f9a/view?usp=sharing)
 
 ### Efecto Blurring
 Imagen original:
