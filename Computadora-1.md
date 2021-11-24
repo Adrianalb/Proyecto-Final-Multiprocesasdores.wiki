@@ -10,7 +10,7 @@ Al ejecutar el programa para obtener los tiempos de ejecución dependiendo del n
 ![test](https://github.com/Adrianalb/Proyecto-Final-Multiprocesasdores/blob/main/Resultados%20computadora%201/pruebaNtCompu1.jpeg)
 
 ### **Numero óptimo de threads:**
-
+4
 
 ### **Ejecuciones:**
 
